@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Create or update the 'cc_plain_white' Looker theme.
 
-The theme gives the Karmayogi Kartavya Karyakram dashboards a plain white page: white
+The theme gives the Citizen Centricity dashboards a plain white page: white
 canvas behind the tiles, white tiles, and no tile shadows. In dashboards-next
 this cannot be set from LookML; it has to be a Looker Theme.
 
